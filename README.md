@@ -525,8 +525,8 @@ Contribuições são bem-vindas! Para contribuir:
 
 ## ⭐ Se este projeto te ajudou, deixe uma estrela!
 
-[![GitHub stars](https://img.shields.io/github/stars/SEU-USUARIO/SistemaPDV?style=social)](https://github.com/SEU-USUARIO/SistemaPDV/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/SEU-USUARIO/SistemaPDV?style=social)](https://github.com/SEU-USUARIO/SistemaPDV/network/members)
+[![GitHub stars](https://img.shields.io/github/stars/SEU-USUARIO/SistemaPDV?style=social)]([https://github.com/SEU-USUARIO/SistemaPDV](https://github.com/CelsoAntunesNogueira/Sistema-Comercio-Local)/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/SEU-USUARIO/SistemaPDV?style=social)]([https://github.com/SEU-USUARIO/SistemaPDV](https://github.com/CelsoAntunesNogueira/Sistema-Comercio-Local)/network/members)
 
 ---
 
